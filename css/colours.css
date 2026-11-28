@@ -1,0 +1,24 @@
+/*variables: https://www.w3schools.com/CSS/css3_variables.asp */
+:root {
+  --transition-duration: 0.2s;
+
+  --midnight-blue:#001f3f;
+  --neon-green: #DBE64C;
+  --off-white: #f6f7ed;
+  --blue: #1e488f;
+  --green: #00804c;
+  --light-green:#74c365;
+  --orange: #F07860;
+
+  /* monochromes */
+  --medium-grey: #808080;
+  --light-grey: #cdcdcd;
+  --white: #ffffff;
+  --black: #000000;
+  --off-black: #323232;
+}
+
+.neon-green{
+    background-color: var(--neon-green);
+    color: var(--midnight-blue)
+}

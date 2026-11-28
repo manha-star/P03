@@ -1,0 +1,31 @@
+
+/* establishing fonts donwloaded from: https://fonts.google.com/specimen/Newsreader?preview.layout=grid&categoryFilters=Serif:%2FSerif%2FTransitional&preview.script=Latn */
+
+@font-face {
+  font-family: 'Newsreader';
+  src: url('../fonts/Newsreader/static/Newsreader_14pt-Bold.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Newsreader';
+  src: url('../fonts/Newsreader/static/Newsreader_14pt-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Newsreader';
+  src: url('../fonts/Newsreader/static/Newsreader_14pt-LightItalic.ttf') format('truetype');
+  font-weight: lighter;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+
+
+

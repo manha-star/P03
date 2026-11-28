@@ -1,0 +1,211 @@
+@import url("./fonts.css");
+@import url("./colours.css");
+
+/*
+  STYLE GUIDE STYLING 
+  Default styling for the style guide 
+*/
+body {
+  font-family: sans-serif;
+  padding: 2rem;
+  color: --var(--off-white);
+}
+
+.remove-pad-marg {
+  padding: 0;
+  margin: 0;
+}
+
+.element {
+  padding-bottom: 2rem;
+  border-top-width: 0.15rem;
+  border-top-style: solid;
+  border-top-color: black;
+}
+
+h1{
+  font-family: "Newsreader";
+  font-weight: bold;
+  font-style: normal;
+  font-size: 4rem;
+}
+
+h2 {
+  font-family: "Newsreader";
+  font-weight: normal;
+  font-style: normal;
+  font-size: 3rem;
+  
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+h3 {
+  margin-top: 1rem;
+  font-family: "Newsreader";
+  font-weight: lighter;
+  font-style: italic;
+  font-size: 2.5rem;
+}
+
+
+p {
+  margin-top: 0;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-weight: normal;
+  font-style: normal;
+  font-size: 1.5rem;
+
+}
+
+.small{
+  font-size: 1rem;
+}
+
+.caption{
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-weight: lighter;
+  font-style: italic;
+  font-size: 1rem;
+
+}
+
+.font-box{
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+
+nav a:hover, nav a:focus {
+  text-decoration: none;
+}
+
+code {
+  background-color: #EEE;
+  padding: 0.5rem;
+  display: block;
+}
+
+
+/* 
+  INTERACTIVE ELEMENTS -------------------
+*/
+
+/* Styling for the navigation button */
+.button-nav {
+  display: inline-block;
+
+  font-family: "Newsreader";
+  font-weight: normal;
+  font-size: 2rem;
+
+  padding: 1rem;
+  color: --var(--midnight-blue);
+  text-decoration: none;
+  transition-duration: 0.5s;
+}
+
+.button-nav:hover, .button-nav:focus {
+  /* background-color: rgb(200,200,200); */
+  text-decoration: underline;
+}
+
+
+
+/* 
+  TEXT ELEMENTS -------------------
+*/
+
+.section-heading{
+  background-color: var(--midnight-blue);
+  color: var(--neon-green);
+  padding: 1rem;
+}
+
+
+/* 
+  COMBINED ELEMENTS -------------------
+*/
+
+nav{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width:100%;
+
+  position: sticky;
+  top:0;
+}
+
+.project-card{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 100%;
+  gap: 1rem;
+}
+
+.project-card img{
+  max-width:100%;
+}
+
+.project-card-details{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+}
+
+/* 
+PAGE SECTIONS 
+*/
+
+.section{
+  padding: 10rem;
+}
+
+.section p{
+  max-width: 50%;
+  margin: 0 auto;
+}
+
+.hero {
+  margin: auto;
+  height: 30rem;
+  /* parent item is relative: https://youtu.be/YEmdHbQBCSQ?si=C8oIVxyJpPdBmZyF */
+  /* position: relative; */
+}
+
+.hero-heading {
+  /* position: absolute; */
+  margin-left:1rem;
+  margin-top:25rem;
+  /* bottom: 50; */
+  /* margin: 0; */
+  /* max-width: 80%; */
+  color: var(--midnight-blue);
+}
+
+
+.overview{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width:100%;
+  gap:4rem;
+}
+
+.overview img{
+  width: 100%;
+  height: auto;
+  
+}
+
+.overview-content{
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 2rem;
+}
+
+.overview-desc{
+  /* https://www.w3schools.com/cssref/pr_grid-column.php */
+  grid-column: 1/span 2;
+}
