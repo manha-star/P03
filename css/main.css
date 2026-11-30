@@ -91,6 +91,10 @@ p {
   gap: 1rem;
 }
 
+.bold{
+  font-weight: bold;
+}
+
 nav a:hover, nav a:focus {
   text-decoration: none;
 }
@@ -162,8 +166,20 @@ nav{
   gap: 1rem;
 }
 
+.project-card a{
+  text-decoration: none;
+  color: var(--black);
+  transition: 0.3s;
+}
+
+.project-card a:hover,
+.project-card a:focus{
+  text-decoration:underline;
+}
+
 .project-card img{
-  max-width:100%;
+  width:100%;
+  height:auto;
 }
 
 .project-card-details{
@@ -222,7 +238,6 @@ PAGE SECTIONS
 
 .overview img{
   width: 100%;
-  height: auto;
   
 }
 
@@ -339,6 +354,10 @@ ANALYSIS SECTION
   /* padding: 7rem; */
   display: grid;
   grid-template-columns: 0.6fr 0.4fr;
+}
+
+.conclusion-box img{
+  width: 100%;
 }
 
 video{
