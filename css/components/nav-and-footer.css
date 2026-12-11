@@ -1,0 +1,94 @@
+/* Styling for the navigation button */
+nav{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width:100%;
+
+  position: sticky;
+  top:0;
+}
+
+.button-nav {
+  display: inline-block;
+
+  font-family: "Newsreader";
+  font-weight: normal;
+  font-size: 2rem;
+
+  padding: 1rem;
+  color: --var(--midnight-blue);
+  text-decoration: none;
+  transition-duration: 0.5s;
+}
+
+.button-nav:hover, .button-nav:focus {
+  /* background-color: rgb(200,200,200); */
+  text-decoration: underline;
+}
+
+
+.footer{
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-left{
+  padding: 1rem;
+}
+
+.footer-left a{
+  color: var(--off-white);
+  text-decoration-color: var(--off-white);
+}
+
+ .footer .button-nav{
+    font-size: 1.5rem;
+  }
+
+@media(max-width:700px){
+
+  nav{
+    flex-direction: column;
+    /* make items centered: https://css-tricks.com/snippets/css/a-guide-to-flexbox/ */
+    align-items: center;
+  }
+
+ 
+  nav div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  /* flex-direction: column; */
+  gap: 0.5rem;
+  }
+
+  .footer{
+    flex-direction: column;
+  }
+
+  .footer div{
+    display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  /* flex-direction: column; */
+  gap: 0.5rem;
+  }
+
+  nav .main{
+    font-size: 3rem;
+  }
+
+  .button-nav{
+    font-size: 1.5rem;
+  }
+
+  .footer .button-nav{
+    font-size: 1.3rem;
+  }
+}
+
+
+
+

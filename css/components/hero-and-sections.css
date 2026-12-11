@@ -1,0 +1,67 @@
+/* @import url("./fonts.css"); */
+/* @import url("./colours.css"); */
+/* @import url("./main.css"); */
+
+.section-heading{
+  background-color: var(--midnight-blue);
+  color: var(--neon-green);
+  padding: 2rem 2rem;
+  /* gradients reference: https://www.w3schools.com/css/css3_gradients.asp */
+  background-image: linear-gradient(to right, var(--light-green), var(--blue));
+
+}
+
+
+/* 
+PAGE SECTIONS 
+*/
+
+.section{
+  display: flex;
+  padding: 10rem 0;
+  /* padding: 10rem; */
+}
+
+.section p{
+  align-content: center;
+  max-width: 50%;
+  margin: 0 auto;
+}
+
+.hero {
+  margin: auto;
+  height: 17rem;
+  /* parent item is relative: https://youtu.be/YEmdHbQBCSQ?si=C8oIVxyJpPdBmZyF */
+  /* position: relative; */
+}
+
+.hero-heading {
+  /* position: absolute; */
+  margin-left:1rem;
+  margin-top:25rem;
+  /* bottom: 50; */
+  /* margin: 0; */
+  /* max-width: 80%; */
+  color: var(--midnight-blue);
+}
+
+/* 
+ANALYSIS SECTION 
+*/
+
+.analysis{
+  font-size: 5rem;
+}
+
+.desc-box{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  padding: 4rem 6rem;
+}
+.desc-box h3{
+  font-weight: normal;
+}
+
+
+
