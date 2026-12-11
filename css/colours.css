@@ -22,3 +22,8 @@
     background-color: var(--neon-green);
     color: var(--midnight-blue)
 }
+
+.midnight-blue{
+  background-color: var(--midnight-blue);
+  color: var(--off-white);
+}

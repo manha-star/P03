@@ -1,5 +1,9 @@
 @import url("./fonts.css");
 @import url("./colours.css");
+@import url("./components/nav-and-footer.css");
+@import url("./components/hero-and-sections.css");
+@import url("./components/project-cards.css");
+@import url("./components/project-page.css");
 
 /*
   STYLE GUIDE STYLING 
@@ -99,6 +103,15 @@ nav a:hover, nav a:focus {
   text-decoration: none;
 }
 
+.intext-link{
+  color: var(--black);
+}
+
+.intext-link:hover, 
+.intext-link:focus{
+  font-weight: bold;
+}
+
 code {
   background-color: #EEE;
   padding: 0.5rem;
@@ -106,268 +119,25 @@ code {
 }
 
 
-/* 
-  INTERACTIVE ELEMENTS -------------------
-*/
-
-/* Styling for the navigation button */
-.button-nav {
-  display: inline-block;
-
-  font-family: "Newsreader";
-  font-weight: normal;
-  font-size: 2rem;
-
-  padding: 1rem;
-  color: --var(--midnight-blue);
-  text-decoration: none;
-  transition-duration: 0.5s;
-}
-
-.button-nav:hover, .button-nav:focus {
-  /* background-color: rgb(200,200,200); */
-  text-decoration: underline;
-}
-
-
-
-/* 
-  TEXT ELEMENTS -------------------
-*/
-
-.section-heading{
-  background-color: var(--midnight-blue);
-  color: var(--neon-green);
-  padding: 2rem 2rem;
-  /* gradients reference: https://www.w3schools.com/css/css3_gradients.asp */
-  background-image: linear-gradient(to right, var(--light-green), var(--blue));
-
-}
-
-
-/* 
-  COMBINED ELEMENTS -------------------
-*/
-
-nav{
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  width:100%;
-
-  position: sticky;
-  top:0;
-}
-
-.project-card{
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  width: 100%;
-  gap: 1rem;
-}
-
-.project-card a{
-  text-decoration: none;
-  color: var(--black);
-  transition: 0.3s;
-}
-
-.project-card a:hover,
-.project-card a:focus{
-  text-decoration:underline;
-}
-
-.project-card img{
-  width:100%;
-  height:auto;
-}
-
-.project-card-details{
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-
-}
-
-/* 
-PAGE SECTIONS 
-*/
-
-.section{
-  padding: 10rem;
-}
-
-.section p{
-  max-width: 50%;
-  margin: 0 auto;
-}
-
-.hero {
-  margin: auto;
-  height: 17rem;
-  /* parent item is relative: https://youtu.be/YEmdHbQBCSQ?si=C8oIVxyJpPdBmZyF */
-  /* position: relative; */
-}
-
-.hero-heading {
-  /* position: absolute; */
-  margin-left:1rem;
-  margin-top:25rem;
-  /* bottom: 50; */
-  /* margin: 0; */
-  /* max-width: 80%; */
-  color: var(--midnight-blue);
-}
-
-
-.overview{
-  display: grid;
-  grid-template-columns: 0.4fr 0.6fr;
-  /* width:100%; */
-  /* gap:4rem; */
-}
-
-.section-blue{
-  background-color: var(--blue);
-  color: var(--neon-green);
-}
-
-.white{
-  color: var(--off-white);
-}
-
-.overview img{
-  width: 100%;
-  
-}
-
-.overview-content{
-  display: grid;
-  grid-template-columns: 220px 1fr;
-  gap: 2rem;
-  padding: 3rem;
-}
-
-.overview-desc{
-  /* https://www.w3schools.com/cssref/pr_grid-column.php */
-  grid-column: 1/span 2;
-}
-
-
-/* 
-ANALYSIS SECTION 
-*/
-
-.analysis{
-  font-size: 5rem;
-}
-
-.desc-box{
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-
-  padding: 4rem 6rem;
-}
-.desc-box h3{
-  font-weight: normal;
-}
-
-/* IMAGE GRID */
-
-.img-grid{
-  display: flex;
-  justify-content:space-between;
-
-  background-color: var(--neon-green);
-  margin: 0 auto;
-
-  margin-bottom: 2rem;
-
-  padding: 1rem;
-
-  width: 70% ;
-}
-
-.figure{
-  position: relative;
-  width: 48%;
-  
-}
-
-.figure-title{
-  /* display: inline; */
-  padding: 1rem;
-  font-size: medium;
-
-  background-color: var(--light-green);
-
-  position: absolute;
-  top: 0;
-  left: 0;
-
-
-}
-
-.figure img {
-  width: 100%;
-  display: block;
-}
-
-.figure-note{
-  padding: 0.5rem 1rem;
-  width: 100%;
-  font-size: medium;
-
-  background-color: var(--light-green);
-}
-
-.challenge-box{
-  display: grid;
-  grid-template-columns: 0.7fr 0.3fr;
-  gap: 3rem ;
-  background-color: var(--orange);
-  height: fit-content;
-  margin: 0 10rem;
-  padding: 3rem;
-}
-
-.challenge-desc{
-  display: flex;
-  flex-direction: column;
-
-  margin: auto 0;
-}
-
-.challenge-box .figure {
-  width: 100%;
-  height: auto;
-}
-
-.challenge-box p{
-  font-size: 1rem;
-}
 
 
 
 
-.conclusion-box{
-  /* padding: 7rem; */
-  display: grid;
-  grid-template-columns: 0.6fr 0.4fr;
-}
 
-.conclusion-box img{
-  width: 100%;
-}
 
-video{
-width: 100%;
-/* margin: 0 auto; */
-}
 
-.conclusion-text{
-  padding: 6rem;
-}
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

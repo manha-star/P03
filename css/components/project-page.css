@@ -1,0 +1,131 @@
+/* 
+PROJECT PAGE COMPONENTS 
+*/
+
+/* PROJECT OVERVIEW */
+
+.overview{
+  display: grid;
+  grid-template-columns: 0.4fr 0.6fr;
+  /* width:100%; */
+  /* gap:4rem; */
+}
+
+.section-blue{
+  background-color: var(--blue);
+  color: var(--neon-green);
+}
+
+.white{
+  color: var(--off-white);
+}
+
+.overview img{
+  width: 100%;
+  
+}
+
+.overview-content{
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 2rem;
+  padding: 3rem;
+}
+
+.overview-desc{
+  /* https://www.w3schools.com/cssref/pr_grid-column.php */
+  grid-column: 1/span 2;
+}
+
+
+/* FIGURE GRID */
+
+.img-grid{
+  display: flex;
+  justify-content:space-between;
+
+  background-color: var(--neon-green);
+  margin: 0 auto;
+
+  margin-bottom: 2rem;
+
+  padding: 1rem;
+
+  width: 70% ;
+}
+
+.figure{
+  position: relative;
+  width: 48%;
+  
+}
+
+.figure-title{
+  /* display: inline; */
+  padding: 1rem;
+  font-size: medium;
+
+  background-color: var(--light-green);
+
+  position: absolute;
+  top: 0;
+  left: 0;
+
+
+}
+
+.figure img {
+  width: 100%;
+  display: block;
+}
+
+.figure-note{
+  padding: 0.5rem 1rem;
+  width: 100%;
+  font-size: medium;
+
+  background-color: var(--light-green);
+}
+
+/* CHALLENGE SECTION */
+.challenge-box{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* grid-template-columns: 0.7fr 0.3fr; */
+  /* gap: 3rem ; */
+  background-color: var(--orange);
+  height: fit-content;
+  margin: 0 10rem;
+  padding: 3rem;
+}
+
+
+.challenge-box .figure {
+  width: 50%;
+  height: auto;
+}
+
+.challenge-box p{
+  font-size: 1rem;
+}
+
+/* CONCLUSION SECTION */
+.conclusion-box{
+  /* padding: 7rem; */
+  display: grid;
+  grid-template-columns: 0.6fr 0.4fr;
+}
+
+.conclusion-box img{
+  width: 100%;
+}
+
+video{
+width: 100%;
+/* margin: 0 auto; */
+}
+
+.conclusion-text{
+  padding: 6rem;
+}
