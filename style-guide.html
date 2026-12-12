@@ -20,12 +20,10 @@
 
 
       <nav>        
-        <a href="#interactive_elements">Interactive Elements</a>
-        <a href="#text_elements">Text Elements</a>
-        <a href="#combined_elements">Combined Elements</a>
-        <!-- <a href="product_listing.html">Product Listing Template</a> -->
-        <!-- <a href="checkout.html">Checkout Template</a> -->
-        <a href="#citations">Citations</a>
+        <a href="#interactive_elements" class="button-nav">Interactive Elements</a>
+        <a href="#text_elements" class="button-nav">Text Elements</a>
+        <a href="#combined_elements" class="button-nav">Combined Elements</a>
+        <a href="#citations" class="button-nav">Citations</a>
       </nav>
     </header>
 
@@ -55,32 +53,13 @@
         <p>.button-nav</p>
 
         <p>Sample code:</p>
-        <code>&lt;a href="#" class="button"&gt;Default Button&lt;/a&gt;</code>
+        <code>&lt;a href="#" class="button-nav"&gt;Default Button&lt;/a&gt;</code>
 
         <p>Rendered element:</p>
         <a class="button-nav" href="#">Default Button</a>
 
       </section>
 
-
-      <!-- <section class="element">
-        <h3>Submit/Reset Buttons</h3>
-      </section> -->
-
-
-      <!-- <section class="element">
-        <h3>Text Input Field with Label</h3>
-      </section> -->
-
-
-      <!-- <section class="element">
-        <h3>Radio Button with Label</h3>
-      </section> -->
-
-
-      <!-- <section class="element">
-        <h3>Image as a Link</h3>
-      </section> -->
 
 
     </section>
@@ -192,9 +171,6 @@
       
       </section>
 
-      <section class="element">
-        <h3>Numbered Lists</h3>
-      </section>
 
     </section>
     <!-- // TEXT ELEMENTS SECTION -->
@@ -208,12 +184,12 @@
       <section class="element">
         <h3>Main Navigation</h3>
         <nav>
-          <a href="#" class="button-nav main">Manha.</a>
+          <a href="index.html" class="button-nav main">Manha.</a>
 
           <div>
-            <a href="#" class="button-nav">About</a>
-            <a href="#" class="button-nav">Projects</a>
-            <a href="#" class="button-nav">Contact</a>
+            <a href="index.html#about" class="button-nav">About</a>
+            <a href="index.html#projects" class="button-nav">Projects</a>
+            <a href="index.html#contact" class="button-nav">Contact</a>
 
           </div>
 
@@ -239,33 +215,120 @@
       </section>
 
       <section class="element">
+        <h3>Footer</h3>
+        <footer>
+      <div class="footer midnight-blue" id="contact">
+
+        <div class="footer-left">
+          <p >Contact me: <a href ="mailto:mts9@sfu.ca">mts9@sfu.ca</a></p>
+          <!-- <p>mts9@sfu.ca</p> -->
+        </div>
+
+        <div>
+          <a href="https://github.com/manha-star/P03" class="button-nav">Git Hub</a>
+          <a href="style-guide.html" class="button-nav">Style Guide</a>
+          <a href="style-guide.html#citations" class="button-nav">Citations</a>
+        </div>
+
+      </div>
+
+    </footer>
+
+
+    <p>css selector:</p>
+    <p class="small">.footer, midnight-blue, .footer-left, .button-nav</p>
+    <p>sample code:</p>
+    <pre>
+      <code>
+        &lt;footer&gt;
+          &lt;div class="footer midnight-blue" id="contact"&gt;
+
+            &lt;div class="footer-left"&gt;
+              &lt;p&gt;
+                Contact me: &lt;a href="mailto:mts9@sfu.ca"&gt;mts9@sfu.ca&lt;/a&gt;
+              &lt;/p&gt;
+              &lt;!-- &lt;p&gt;mts9@sfu.ca&lt;/p&gt; --&gt;
+            &lt;/div&gt;
+
+            &lt;div&gt;
+              &lt;a href="https://github.com/manha-star/P03" class="button-nav"&gt;Git Hub&lt;/a&gt;
+              &lt;a href="style-guide.html" class="button-nav"&gt;Style Guide&lt;/a&gt;
+              &lt;a href="style-guide.html#citations" class="button-nav"&gt;Citations&lt;/a&gt;
+            &lt;/div&gt;
+
+          &lt;/div&gt;
+        &lt;/footer&gt;
+
+      </code>
+    </pre>
+  
+      </section>
+
+      <section class="element">
+        <h3>Section Heading</h3>
+        <div headingoffset ="1">
+        <h2 class="section-heading">Analysis</h2>
+        </div>
+
+         <p>css selector:</p>
+        <p class="small">.section-heading</p>
+    <p>sample code:</p>
+    <pre>
+      <code>
+        &lt;h2 class="section-heading"&gt;Analysis&lt;/h2&gt;
+
+      </code>
+    </pre>
+
+
+
+      </section>
+
+      <section class="element">
         <h3>Project Listings</h3>
-        <div class="project-card">
-          <div>
-            <img src="img/staying-cool.svg"alt="staying cool publication">
-          </div>
-          <div class="project-card-details">
-            <h3>Staying Cool Publication</h3>
-            <p>A publication for educating youth about ‘extreme heat’ and methods for care. </p>
-            <p class="caption">InDesign | Illustrator | Photoshop</p>
-          </div>
-        </div>
          <div class="project-card">
-          <div>
-            <img src="img/staying-cool.svg"alt="staying cool publication">
-          </div>
-          <div class="project-card-details">
-            <h3>Staying Cool Publication</h3>
-            <p>A publication for educating youth about ‘extreme heat’ and methods for care. </p>
-            <p class="caption">InDesign | Illustrator | Photoshop</p>
-          </div>
+            <div>
+              <img src="img/staying-cool.svg" alt="staying cool publication">
+            </div>
+            <div class="project-card-details">
+              <a href="staying-cool-publication.html">
+              <h3>Staying Cool Publication</h3>
+              <p>A publication for educating youth about ‘extreme heat’ and methods for care. </p>
+              <p class="caption">InDesign | Illustrator | Photoshop</p>
+              </a>
+            </div>
         </div>
+
+         <p>css selector:</p>
+        <p class="small">.project-card, .project-card-details, .caption</p>
+        <p>sample code:</p>
+
+        <pre>
+          <code>
+            &lt;div class="project-card"&gt;
+              &lt;div&gt;
+                &lt;img src="img/staying-cool.svg" alt="staying cool publication"&gt;
+              &lt;/div&gt;
+
+              &lt;div class="project-card-details"&gt;
+                &lt;a href="staying-cool-publication.html"&gt;
+                  &lt;h3&gt;Staying Cool Publication&lt;/h3&gt;
+                  &lt;p&gt;
+                    A publication for educating youth about ‘extreme heat’
+                    and methods for care.
+                  &lt;/p&gt;
+                  &lt;p class="caption"&gt;InDesign | Illustrator | Photoshop&lt;/p&gt;
+                &lt;/a&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          </code>
+        </pre>
       </section>
 
       <section class="element">
         <h3>Overview Section</h3>
         <div class="overview section-blue">
-          <img src="img/biofeedback-overview-img.svg">
+          <img src="img/biofeedback-overview-img.svg" alt="biofeedback image">
 
           <div class="overview-content">
             <p class="overview-desc white">The Biofeedback Flower...</p>
@@ -284,7 +347,7 @@
         <pre>
           <code>
             &lt;div class="overview section-blue"&gt;
-              &lt;img src="img/biofeedback-overview-img.svg"&gt;
+              &lt;img src="img/biofeedback-overview-img.svg" alt="biofeedback image"&gt;
 
               &lt;div class="overview-content"&gt;
                 &lt;p class="overview-desc white">The Biofeedback Flower...&lt;/p&gt;
@@ -304,12 +367,163 @@
         
       </section>
 
-       <!--<section class="element">
-        <h3>Checkout Cart</h3>
-      </section> -->
+       <section class="element">
+        <h3>Description Box</h3>
+
+        <div class="desc-box">
+          <h3 class="analysis">Research</h3>
+          <p>To develop a mechanism that simulates a flower bloom, I first studied and sketched the blooming motion of real flowers (Figure 1). I then researched existing solutions and found a robotic flower mechanism by Leo’s Bag of Tricks (Figure 2). Their design uses a motor-driven rack-and-pinion system to rotate five gear-connected petals, creating a synchronized blooming motion. Due to its simplicity and effective petal actuation, this mechanism became the foundation for my final design.</p>
+
+        </div>
+
+        <h3>css selectors:</h3>
+        <p class="small">.desc-box, .analysis</p>
+        <h3>sample code:</h3>
+        <pre>
+          <code>
+           &lt;div class="desc-box"&gt;
+            &lt;h3 class="analysis"&gt;Research&lt;/h3&gt;
+            &lt;p&gt;
+              To develop a mechanism that simulates a flower bloom,
+              I first studied and sketched the blooming motion of real
+              flowers (Figure 1). I then researched existing solutions
+              and found a robotic flower mechanism by Leo’s Bag of
+              Tricks (Figure 2). Their design uses a motor-driven
+              rack-and-pinion system to rotate five gear-connected
+              petals, creating a synchronized blooming motion.
+              Due to its simplicity and effective petal actuation,
+              this mechanism became the foundation for my final design.
+            &lt;/p&gt;
+          &lt;/div&gt;
+
+
+          </code>
+
+        </pre>
+
+      </section> 
+
+      <section class="element">
+        <h3>Figure Grid</h3>
+        <div class="img-grid">
+
+          <div class="figure">
+            <p class="figure-title">Figure 1: Typesetting Example 1</p>
+            <img src="img/typesetting1.png" alt="typesetting example 1">
+            <p class="figure-note">Note. Screenshot by the author. 2026</p>
+          </div>
+
+          <div class="figure">
+            <p class="figure-title">Figure 2: Typesetting Example 2</p>
+            <img src="img/typesetting2.png" alt="typesetting example 2">
+            <p class="figure-note">Note. Screenshot by the author. 2026</p>
+          </div>
+
+        </div>
+
+        <h3>css selectors:</h3>
+        <p class="small">.img-grid, .figure, .figure-title, .figure-note</p>
+        <h3>sample code:</h3>
+        <pre>
+          <code>
+           &lt;div class="img-grid"&gt;
+
+            &lt;div class="figure"&gt;
+              &lt;p class="figure-title"&gt;Figure 1: Typesetting Example 1&lt;/p&gt;
+              &lt;img src="img/typesetting1.png" alt="typesetting example 1"&gt;
+              &lt;p class="figure-note"&gt;Note. Screenshot by the author. 2026&lt;/p&gt;
+            &lt;/div&gt;
+
+            &lt;div class="figure"&gt;
+              &lt;p class="figure-title"&gt;Figure 2: Typesetting Example 2&lt;/p&gt;
+              &lt;img src="img/typesetting2.png" alt="typesetting example 2"&gt;
+              &lt;p class="figure-note"&gt;Note. Screenshot by the author. 2026&lt;/p&gt;
+            &lt;/div&gt;
+
+          &lt;/div&gt;
+
+
+          </code>
+
+        </pre>
+
+      </section>
+
+      <section id="element">
+        <h3>Challenge Box</h3>
+        <div class="challenge-box">
+          <div class="challenge-desc">
+            <h3>Challenge</h3>
+            <p>My problem was designing the layout to break traditional design conventions, without getting too chaotic with the placements. To solve this problem, I iterated through many versions(Figure 3, 4) and had many feedback sessions with my professor. </p>
+
+          </div>
+
+
+        </div>
+
+        <h3>css selectors:</h3>
+        <p class="small">.challenge-box, .challenge-desc</p>
+        <h3>sample code:</h3>
+        <pre>
+          <code>
+           &lt;div class="challenge-box"&gt;
+            &lt;div class="challenge-desc"&gt;
+              &lt;h3&gt;Challenge&lt;/h3&gt;
+              &lt;p&gt;
+                My problem was designing the layout to break traditional
+                design conventions, without getting too chaotic with the
+                placements. To solve this problem, I iterated through many
+                versions(Figure 3, 4) and had many feedback sessions with
+                my professor.
+              &lt;/p&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+
+          </code>
+
+        </pre>
+
+
+
+      </section>
+
+      <section class="element">
+        <h3>Conclusion Section</h3>
+        <div class="conclusion-box">
+        <p class="conclusion-text">Through this project, I developed strong proficiency in Adobe InDesign, alongside supporting tools like Photoshop and Premiere Pro. Most importantly, I learned how to strategically apply typography, layout, and visual hierarchy to create an engaging reading experience for a Gen Z audience. Balancing unconventional layouts with readability challenged me to think critically about how design choices affect readability. The final result was a polished, print-ready magazine that successfully conveyed important information about extreme heat while maintaining a distinctive and visually compelling design.
+        </p>
+          <img src="img/finalspreads.png" alt="final spreads">
+      </div>
+
+      <h3>css selectors:</h3>
+        <p class="small">.conclusion-box, .conclusion-text</p>
+        <h3>sample code:</h3>
+        <pre>
+          <code>
+          &lt;div class="conclusion-box"&gt;
+            &lt;p class="conclusion-text"&gt;
+              Through this project, I developed strong proficiency in Adobe
+              InDesign, alongside supporting tools like Photoshop and Premiere Pro.
+              Most importantly, I learned how to strategically apply typography,
+              layout, and visual hierarchy to create an engaging reading experience
+              for a Gen Z audience. Balancing unconventional layouts with readability
+              challenged me to think critically about how design choices affect
+              readability. The final result was a polished, print-ready magazine
+              that successfully conveyed important information about extreme heat
+              while maintaining a distinctive and visually compelling design.
+            &lt;/p&gt;
+
+            &lt;img src="img/finalspreads.png" alt="final spreads"&gt;
+          &lt;/div&gt;
+          </code>
+
+        </pre>
+
+
+      </section>
 
     </section>
-    <!-- // COMBINED ELEMENTS SECTION -->
+
 
 
 
