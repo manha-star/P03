@@ -21,6 +21,8 @@ PROJECT PAGE COMPONENTS
 }
 
 .overview img{
+  align-self: center;
+
   width: 100%;
   
 }
@@ -33,9 +35,63 @@ PROJECT PAGE COMPONENTS
 }
 
 .overview-desc{
-  /* https://www.w3schools.com/cssref/pr_grid-column.php */
+  /*to get it to span two columms: https://www.w3schools.com/cssref/pr_grid-column.php */
   grid-column: 1/span 2;
 }
+
+@media(max-width:1200px){
+
+
+  .overview-content p {
+    /* padding: 1rem; */
+    font-size: 1.2rem;
+    /* margin-top: 0; */
+  }
+
+
+
+  .light{
+    font-size: 1rem;
+  }
+
+}
+
+@media(max-width:1000px){
+  .overview-content{
+    gap:1rem;
+    /* padding: 1rem; */
+  }
+
+  .overview-content p{
+    font-size: 1rem;
+  }
+
+  .overview-content h3{
+    /* margin: 0; */
+    font-size: 2rem;
+  }
+
+
+}
+
+
+
+@media(max-width:700px){
+  .overview{
+    grid-template-columns: 1fr;
+    /* justify-content: center; */
+  }
+
+  .overview img{
+    padding: 3rem;
+    max-width: 80%;
+    justify-self: center;
+    /* align-self: center; */
+  }
+
+
+}
+
 
 
 /* FIGURE GRID */
