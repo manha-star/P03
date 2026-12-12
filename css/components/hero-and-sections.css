@@ -43,23 +43,7 @@ PAGE SECTIONS
   color: var(--midnight-blue);
 }
 
-/* 
-ANALYSIS SECTION 
-*/
 
-.analysis{
-  font-size: 5rem;
-}
-
-.desc-box{
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-
-  padding: 4rem 6rem;
-}
-.desc-box h3{
-  font-weight: normal;
-}
 
 
 @media(max-width:700px){

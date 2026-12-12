@@ -76,7 +76,7 @@ PROJECT PAGE COMPONENTS
 
 
 
-@media(max-width:700px){
+@media(max-width:750px){
   .overview{
     grid-template-columns: 1fr;
     /* justify-content: center; */
@@ -143,6 +143,97 @@ PROJECT PAGE COMPONENTS
   background-color: var(--light-green);
 }
 
+
+@media (max-width: 900px) {
+    .img-grid {
+        width: 85%;
+        gap: 1rem;
+    }
+
+    .figure {
+        width: 50%;
+    }
+}
+
+
+@media (max-width: 700px) {
+    .img-grid {
+        flex-direction: column;
+        align-items: center;
+        width: 90%;
+        gap: 1.5rem;
+        
+    }
+
+    .figure {
+        width: 100%;
+    }
+
+    .figure-title {
+        padding: 0.5rem;
+        font-size: small;
+    }
+
+    .figure-note {
+
+        font-size: small;
+    }
+}
+
+
+/* 
+ANALYSIS SECTION 
+*/
+
+.analysis{
+  font-size: 5rem;
+}
+
+.desc-box{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  padding: 4rem 6rem;
+}
+.desc-box h3{
+  font-weight: normal;
+}
+
+
+@media (max-width: 1200px) {
+    .analysis {
+        font-size: 3rem;
+    }
+
+    .desc-box {
+        padding: 3rem;
+        gap: 2rem;
+    }
+
+    .desc-box p{
+      font-size: 1.2rem;
+    }
+}
+
+
+@media (max-width: 700px) {
+    .analysis {
+        font-size: 2.5rem;
+    }
+
+    .desc-box {
+        grid-template-columns: 1fr;
+        padding: 2rem 1.5rem;
+        gap: 1rem;
+    }
+
+    .desc-box p{
+      font-size: 1rem;
+    }
+}
+
+
+
 /* CHALLENGE SECTION */
 .challenge-box{
   display: flex;
@@ -152,8 +243,11 @@ PROJECT PAGE COMPONENTS
   /* gap: 3rem ; */
   background-color: var(--orange);
   height: fit-content;
-  margin: 0 10rem;
+  /* centres box */
+  margin: 0 auto; 
   padding: 3rem;
+
+  max-width: 56rem;
 }
 
 
@@ -164,6 +258,41 @@ PROJECT PAGE COMPONENTS
 
 .challenge-box p{
   font-size: 1rem;
+  max-width: 675px;
+
+}
+
+
+
+@media (max-width: 900px) {
+    .challenge-box {
+        margin: 0 4rem;
+        padding: 2rem;
+    }
+
+    .challenge-box .figure {
+        width: 70%;
+    }
+}
+
+@media (max-width: 700px) {
+    .challenge-box {
+        margin: 0 1rem;
+        padding: 1.5rem;
+    }
+
+    .challenge-box .figure {
+        width: 100%;
+    }
+
+    .challenge-box p {
+        font-size: 0.9rem;
+    }
+
+    .challenge-box .figure-title,
+    .challenge-box .figure-note {
+        font-size: 0.8rem;
+    }
 }
 
 /* CONCLUSION SECTION */
@@ -184,4 +313,29 @@ width: 100%;
 
 .conclusion-text{
   padding: 6rem;
+  max-width: 56rem;
+  margin: 0 auto;
+}
+
+
+@media (max-width: 1200px) {
+    .conclusion-box {
+        grid-template-columns: 1fr;
+    }
+
+    .conclusion-text {
+        padding: 2rem 1.5rem;
+        font-size: 1.2rem;
+    }
+
+    .conclusion-box video {
+      padding: 3rem;
+      max-width: 80%;
+      justify-self: center;
+     
+
+    
+        /* display: block; */
+       
+    }
 }
