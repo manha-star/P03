@@ -20,7 +20,7 @@
 @font-face {
   font-family: 'Newsreader';
   src: url('../fonts/Newsreader/static/Newsreader_14pt-LightItalic.ttf') format('truetype');
-  font-weight: lighter;
+  font-weight:300;
   font-style: italic;
   font-display: swap;
 }
