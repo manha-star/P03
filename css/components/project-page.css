@@ -98,7 +98,9 @@ PROJECT PAGE COMPONENTS
 
 .img-grid{
   display: flex;
-  justify-content:space-between;
+  /* justify-content:space-between; */
+  justify-content: center;
+  gap:1rem;
 
   background-color: var(--neon-green);
   margin: 0 auto;

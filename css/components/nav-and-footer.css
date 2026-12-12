@@ -41,6 +41,12 @@ nav{
 .footer-left a{
   color: var(--off-white);
   text-decoration-color: var(--off-white);
+  
+}
+
+.footer-left a:hover, .footer-left a:focus{
+  color: var(--neon-green);
+
 }
 
  .footer .button-nav{
