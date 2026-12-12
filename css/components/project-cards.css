@@ -30,3 +30,28 @@
   justify-content: center;
 
 }
+
+@media(max-width:800px){
+
+  .project-card-details h3{
+  margin-bottom:0.5rem;
+  font-size: 2rem;
+  }
+
+  .project-card-details p{
+    font-size: 1rem;
+  }
+
+
+}
+
+@media(max-width:570px){
+
+   .project-card{
+    grid-template-columns: 1fr;
+  }
+
+  .project-card-details{
+    padding: 1rem;
+  }
+}
